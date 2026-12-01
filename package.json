@@ -1,0 +1,17 @@
+{
+  "name": "goit-js-hw-12-countries",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "parcel src/index.html",
+    "build": "parcel build src/index.html --public-url ./"
+  },
+  "devDependencies": {
+    "parcel": "^2.13.3"
+  },
+  "dependencies": {
+    "lodash.debounce": "^4.0.8",
+    "pnotify": "^4.0.0"
+  }
+}

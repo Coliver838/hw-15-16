@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f7fb" />
+    <title>Пошук країн</title>
+    <link rel="preconnect" href="https://restcountries.com" />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <p class="eyebrow">Інтерактивний довідник</p>
+        <h1>Знайди країну</h1>
+        <p class="intro">Введи назву країни, щоб побачити коротку довідку.</p>
+      </header>
+
+      <section class="search-panel" aria-label="Пошук країн">
+        <label for="country-input">Назва країни</label>
+        <div class="input-wrap">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="country-input" type="search" autocomplete="off" placeholder="Наприклад, Ukraine" />
+          <button id="clear-button" class="clear-button" type="button" aria-label="Очистити поле" hidden>×</button>
+        </div>
+        <p class="hint">Результати з’являться автоматично</p>
+      </section>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+      <section id="results" class="results" aria-live="polite"></section>
+      <footer>Дані про країни надає REST Countries</footer>
+    </main>
+    <script type="module" src="./js/index.js"></script>
+  </body>
+</html>
